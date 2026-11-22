@@ -1,0 +1,5 @@
+node_modules/
+research/
+*.tar.gz
+*.zip
+qa/
